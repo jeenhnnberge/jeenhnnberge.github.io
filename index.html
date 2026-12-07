@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本动漫男女禁十八 | 映像分级观察站·成熟向动画的创作与边界</title>
+<meta name="description" content="映像分级观察站聚焦日本动漫男女禁十八题材的创作脉络、分级制度与观赏指南，为成年观众梳理成熟向动画的类型谱系与安全观看要点。">
+<meta name="keywords" content="日本动漫男女禁十八,成熟向动画,分级制度,动画创作,动画观察">
+<meta name="author" content="映像分级观察站">
+<meta name="theme-color" content="#1b2140">
+<link rel="canonical" href="https://example.com/anime-mature-guide">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "映像分级观察站",
+  "url": "https://example.com/anime-mature-guide",
+  "description": "聚焦日本动漫男女禁十八题材的创作脉络、分级制度与观赏指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "映像分级观察站",
+    "url": "https://example.com"
+  }
+}
+</script>
+<style>
+  :root {
+    --brand: #e05a7a;
+    --brand-deep: #b23a5a;
+    --ink: #1b2140;
+    --ink-soft: #39406b;
+    --muted: #6b7194;
+    --line: #d9dcec;
+    --bg: #f5f6fb;
+    --surface: #ffffff;
+    --accent: #3c5bd8;
+    --accent-soft: #e6ebff;
+    --radius: 14px;
+    --shadow: 0 10px 30px rgba(27, 33, 64, 0.08);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.75;
+    font-size: 16px;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+  .wrap { width: min(1160px, 92vw); margin: 0 auto; }
+
+  /* Header */
+  .site-header {
+    position: sticky; top: 0; z-index: 60;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .header-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem; padding: 0.75rem 0;
+  }
+  .logo {
+    display: flex; align-items: center; gap: 0.6rem;
+    font-weight: 800; font-size: 1.05rem; color: var(--ink);
+  }
+  .logo-mark {
+    width: 34px; height: 34px; border-radius: 10px;
+    background: linear-gradient(135deg, var(--brand), var(--accent));
+    color: #fff; display: grid; place-items: center;
+    font-size: 0.9rem; font-weight: 800;
+  }
+  .logo span.sub { font-size: 0.7rem; color: var(--muted); font-weight: 500; display: block; letter-spacing: 0.05em; }
+  .nav-desktop { display: flex; gap: 1.1rem; align-items: center; }
+  .nav-desktop a {
+    color: var(--ink-soft); font-size: 0.9rem; font-weight: 600;
+    padding: 0.35rem 0.2rem; border-radius: 6px;
+  }
+  .nav-desktop a:hover { color: var(--brand-deep); background: var(--accent-soft); }
+  .nav-toggle {
+    display: none;
+    background: var(--ink); color: #fff; border: none;
+    padding: 0.5rem 0.8rem; border-radius: 8px; font-size: 0.85rem;
+    cursor: pointer;
+  }
+  .nav-mobile {
+    display: none; flex-direction: column; gap: 0.2rem;
+    padding: 0.6rem 0 1rem; border-top: 1px solid var(--line);
+  }
+  .nav-mobile.open { display: flex; }
+  .nav-mobile a {
+    padding: 0.6rem 0.4rem; font-weight: 600; color: var(--ink-soft);
+    border-radius: 8px;
+  }
+  .nav-mobile a:hover { background: var(--accent-soft); color: var(--brand-deep); }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    padding: clamp(2.2rem, 6vw, 4.5rem) 0 clamp(2rem, 5vw, 3.5rem);
+    background:
+      radial-gradient(900px 420px at 85% -10%, rgba(224,90,122,0.22), transparent 70%),
+      radial-gradient(760px 380px at 8% 110%, rgba(60,91,216,0.16), transparent 70%),
+      linear-gradient(180deg, #ffffff, var(--bg));
+    border-bottom: 1px solid var(--line);
+  }
+  .hero-grid {
+    display: grid; gap: 2rem;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    align-items: center;
+  }
+  .kicker {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    background: #fff; border: 1px solid var(--line);
+    color: var(--brand-deep); font-weight: 700; font-size: 0.78rem;
+    letter-spacing: 0.08em; padding: 0.3rem 0.8rem; border-radius: 999px;
+    box-shadow: var(--shadow);
+  }
+  h1 {
+    font-size: clamp(1.7rem, 4.4vw, 3rem);
+    line-height: 1.2; margin: 1rem 0 0.9rem;
+    letter-spacing: -0.01em;
+    font-weight: 900;
+  }
+  h1 em { font-style: normal; color: var(--brand-deep); }
+  .hero-lead { color: var(--ink-soft); font-size: clamp(0.95rem, 1.4vw, 1.05rem); max-width: 44em; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.4rem; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 0.45rem;
+    border-radius: 999px; padding: 0.65rem 1.2rem;
+    font-weight: 700; font-size: 0.9rem; cursor: pointer;
+    border: 1px solid transparent; transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s;
+  }
+  .btn-primary { background: var(--brand); color: #fff; }
+  .btn-primary:hover { background: var(--brand-deep); color: #fff; text-decoration: none; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(178,58,90,0.3); }
+  .btn-ghost { background: #fff; color: var(--ink); border-color: var(--line); }
+  .btn-ghost:hover { color: var(--brand-deep); border-color: var(--brand); text-decoration: none; transform: translateY(-2px); }
+  .hero-figure {
+    position: relative; border-radius: 20px; overflow: hidden;
+    border: 6px solid #fff; box-shadow: var(--shadow);
+    background: #dfe3f3;
+  }
+  .hero-figure img { aspect-ratio: 4/5; object-fit: cover; }
+  .hero-figure figcaption {
+    position: absolute; inset: auto 0 0 0;
+    padding: 1.6rem 1rem 0.8rem; color: #fff; font-size: 0.78rem;
+    background: linear-gradient(180deg, transparent, rgba(20,24,48,0.82));
+  }
+  .stat-row {
+    display: grid; grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 0.8rem; margin-top: 1.8rem;
+  }
+  .stat {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 0.8rem 0.9rem; box-shadow: var(--shadow);
+  }
+  .stat b { display: block; font-size: 1.3rem; color: var(--brand-deep); line-height: 1.3; }
+  .stat span { font-size: 0.75rem; color: var(--muted); }
+
+  /* Sections */
+  section { padding: clamp(2rem, 5vw, 3.6rem) 0; }
+  .sec-head { max-width: 46em; margin-bottom: 1.6rem; }
+  .sec-head h2 {
+    font-size: clamp(1.35rem, 2.6vw, 1.9rem); margin: 0.35rem 0 0.5rem; line-height: 1.3;
+  }
+  .sec-head p { color: var(--muted); margin: 0; font-size: 0.95rem; }
+  .eyebrow {
+    font-size: 0.75rem; font-weight: 800; letter-spacing: 0.16em;
+    color: var(--accent); text-transform: uppercase;
+  }
+
+  .card-grid {
+    display: grid; gap: 1.1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 1.2rem 1.2rem 1.3rem; box-shadow: var(--shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(27,33,64,0.12); border-color: #c9cee6; }
+  .card h3 { margin: 0.2rem 0 0.5rem; font-size: 1.05rem; }
+  .tag {
+    display: inline-block; font-size: 0.72rem; font-weight: 700;
+    color: var(--brand-deep); background: #fdeaf0;
+    padding: 0.15rem 0.6rem; border-radius: 999px; margin-bottom: 0.5rem;
+  }
+  .card p { margin: 0.4rem 0 0; font-size: 0.92rem; color: var(--ink-soft); }
+
+  .split {
+    display: grid; gap: 2rem;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+  }
+  .figure-box { border-radius: 18px; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); background: #e7eaf6; }
+  .figure-box img { aspect-ratio: 16/10; object-fit: cover; }
+  .figure-box figcaption { padding: 0.7rem 1rem; font-size: 0.78rem; color: var(--muted); background: #fff; }
+
+  /* Filter / search */
+  .filter-bar {
+    display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center;
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 0.9rem 1rem; box-shadow: var(--shadow); margin-bottom: 1.2rem;
+  }
+  .filter-bar input[type="search"] {
+    flex: 1 1 220px; min-width: 0;
+    padding: 0.6rem 0.9rem; border: 1px solid var(--line); border-radius: 999px;
+    font-size: 0.9rem; font-family: inherit; color: var(--ink); background: var(--bg);
+  }
+  .filter-bar input[type="search"]:focus { background: #fff; border-color: var(--accent); }
+  .chip {
+    border: 1px solid var(--line); background: #fff; color: var(--ink-soft);
+    border-radius: 999px; padding: 0.4rem 0.85rem; font-size: 0.82rem;
+    font-weight: 600; cursor: pointer; transition: all 0.18s;
+  }
+  .chip:hover { border-color: var(--brand); color: var(--brand-deep); }
+  .chip.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .no-result { display: none; padding: 1rem; color: var(--muted); font-size: 0.9rem; }
+  .no-result.show { display: block; }
+  .job-card.hide { display: none; }
+
+  /* Timeline */
+  .timeline { border-left: 3px solid var(--line); padding-left: 1.4rem; margin: 0; list-style: none; }
+  .timeline li { position: relative; padding-bottom: 1.5rem; }
+  .timeline li::before {
+    content: ""; position: absolute; left: calc(-1.4rem - 8px); top: 0.5rem;
+    width: 13px; height: 13px; border-radius: 50%;
+    background: var(--brand); border: 3px solid #fff; box-shadow: 0 0 0 2px var(--line);
+  }
+  .timeline b { display: block; color: var(--brand-deep); font-size: 0.85rem; letter-spacing: 0.04em; }
+  .timeline h3 { margin: 0.15rem 0 0.4rem; font-size: 1.02rem; }
+  .timeline p { margin: 0; font-size: 0.92rem; color: var(--ink-soft); }
+
+  /* FAQ */
+  .faq { display: grid; gap: 0.7rem; }
+  .faq-item { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+  .faq-q {
+    width: 100%; text-align: left; background: none; border: none;
+    padding: 1rem 1.1rem; font-size: 0.98rem; font-weight: 700; color: var(--ink);
+    display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    cursor: pointer; font-family: inherit;
+  }
+  .faq-q:hover { color: var(--brand-deep); background: #fcfcff; }
+  .faq-q .icon { transition: transform 0.2s ease; color: var(--brand); font-size: 1.1rem; flex: none; }
+  .faq-item.open .faq-q .icon { transform: rotate(45deg); }
+  .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+  .faq-a p { margin: 0; padding: 0 1.1rem 1.1rem; font-size: 0.92rem; color: var(--ink-soft); }
+
+  /* Interactive actions */
+  .action-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
+  .pill-btn {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    border: 1px solid var(--line); background: #fff; color: var(--ink-soft);
+    border-radius: 999px; padding: 0.45rem 0.9rem; font-size: 0.84rem;
+    font-weight: 700; cursor: pointer; transition: all 0.18s; font-family: inherit;
+  }
+  .pill-btn:hover { border-color: var(--brand); color: var(--brand-deep); }
+  .pill-btn.liked { background: #fdeaf0; border-color: #f2b7c8; color: var(--brand-deep); }
+  .pill-btn.saved { background: var(--accent-soft); border-color: #bcc8f5; color: var(--accent); }
+
+  .toast {
+    position: fixed; left: 50%; bottom: 2rem; transform: translate(-50%, 20px);
+    background: var(--ink); color: #fff; padding: 0.7rem 1.2rem;
+    border-radius: 999px; font-size: 0.85rem; z-index: 100;
+    opacity: 0; pointer-events: none; transition: all 0.25s ease;
+    box-shadow: 0 12px 30px rgba(27,33,64,0.3);
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  .back-top {
+    position: fixed; right: 1.1rem; bottom: 1.2rem;
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--ink); color: #fff; border: none; cursor: pointer;
+    display: grid; place-items: center; font-size: 1rem;
+    opacity: 0; pointer-events: none; transition: all 0.25s; z-index: 80;
+  }
+  .back-top.show { opacity: 1; pointer-events: auto; }
+
+  footer {
+    background: var(--ink); color: #c9cde3;
+    padding: 2.6rem 0 1.6rem; margin-top: 1rem;
+  }
+  .foot-grid {
+    display: grid; gap: 1.6rem;
+    grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 0.8fr));
+  }
+  footer h4 { color: #fff; font-size: 0.95rem; margin: 0 0 0.7rem; }
+  footer p { font-size: 0.86rem; margin: 0.4rem 0; line-height: 1.7; }
+  footer a { color: #dfe3f6; font-size: 0.86rem; }
+  footer a:hover { color: #fff; }
+  .foot-links { display: flex; flex-direction: column; gap: 0.35rem; }
+  .copyright { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 1.8rem; padding-top: 1rem; font-size: 0.78rem; color: #9ba1c2; text-align: center; }
+
+  @media (max-width: 1024px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-figure { max-width: 520px; }
+    .split { grid-template-columns: 1fr; }
+    .foot-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 768px) {
+    .nav-desktop { display: none; }
+    .nav-toggle { display: inline-block; }
+    .stat-row { grid-template-columns: 1fr 1fr; }
+    .foot-grid { grid-template-columns: 1fr; }
+    body { font-size: 15px; }
+  }
+  @media (max-width: 420px) {
+    .stat-row { grid-template-columns: 1fr; }
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="映像分级观察站首页">
+      <span class="logo-mark" aria-hidden="true">映</span>
+      <span>映像分级观察站<span class="sub">MATURE ANIME REVIEW</span></span>
+    </a>
+    <nav class="nav-desktop" aria-label="主导航">
+      <a href="#types">类型谱系</a>
+      <a href="#catalog">片单观察</a>
+      <a href="#history">创作脉络</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMobile">菜单</button>
+  </div>
+  <div class="wrap">
+    <nav class="nav-mobile" id="navMobile" aria-label="移动端导航">
+      <a href="#types">类型谱系</a>
+      <a href="#catalog">片单观察</a>
+      <a href="#history">创作脉络</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">成年观众 · 分级观察 · 理性指引</span>
+        <h1 id="heroTitle">日本动漫男女禁十八：<em>成熟向动画</em>的创作地图与观看边界</h1>
+        <p class="hero-lead">
+          这里不提供刺激性罗列，而是把「日本动漫男女禁十八」放进创作史、分级制度与观赏习惯的框架里看。
+          从叙事动机、角色塑造到画面语言，成熟向动画自有其类型逻辑，也有一整套被行业与平台共同维护的边界规范。
+          我们以观察者视角，整理一份可供成年观众安心查阅的成熟向动画阅览手册。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalog">查看片单观察</a>
+          <a class="btn btn-ghost" href="#guide">进入观看指南</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>3 级</b><span>日本影像分级体系常见层级</span></div>
+          <div class="stat"><b>12 类</b><span>成熟向叙事分支梳理</span></div>
+          <div class="stat"><b>18+</b><span>成年观众自检口径</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=960&q=70"
+             alt="深色背景下的动画分镜稿与调色板，象征日本动漫男女禁十八题材的创作审阅过程" loading="lazy" width="960" height="1200">
+        <figcaption>分镜台前：成熟向动画从脚本、分镜到成片，需要经过多轮内容审核与分级确认。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="types" aria-labelledby="typesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GENRE MAP</span>
+        <h2 id="typesTitle">成熟向动画的类型谱系：不止于标签</h2>
+        <p>把「日本动漫男女禁十八」当成单一标签，会错过它的丰富层次。真正让成年观众停留的，往往是类型内部对关系、欲望与选择的严肃书写。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="tag">情感心理</span>
+          <h3>关系张力与自省叙事</h3>
+          <p>这一类成熟向动画把重心放在人物内心的犹豫与边界感，身体表达只是情绪出口之一，真正的主角是「他们如何面对自己」。</p>
+        </article>
+        <article class="card">
+          <span class="tag">社会写实</span>
+          <h3>都市夜行与职场暗面</h3>
+          <p>深夜时段播放的成熟向作品常以成人社会为舞台，用克制的镜头语言描摹孤独与松弛，让日本动漫男女禁十八具备现实主义底色。</p>
+        </article>
+        <article class="card">
+          <span class="tag">悬疑惊悚</span>
+          <h3>成人冒险与心理博弈</h3>
+          <p>高年龄分级作品可容纳更复杂的暴力与心理描写，推理结构和角色动机密度显著提高，适合能接受强叙事的成年观众。</p>
+        </article>
+        <article class="card">
+          <span class="tag">情欲美学</span>
+          <h3>画面语言与色彩表达</h3>
+          <p>成熟向动画的美术指导往往更为讲究，光影、留白与色温共同服务于情绪，而非单纯的视觉刺激。</p>
+        </article>
+        <article class="card">
+          <span class="tag">改编程</span>
+          <h3>漫画原作与动画再演绎</h3>
+          <p>许多成熟向动画改编自成人向漫画，动画团队需要在保留原作气质与电视分级之间寻找平衡，这构成观察的重要角度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">女性视角</span>
+          <h3>女性向成熟表达</h3>
+          <p>近年来女性向成熟作品明显增多，强调双向尊重与情绪安全，为日本动漫男女禁十八补上了更细腻的性别视角。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" aria-labelledby="catalogTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CATALOG</span>
+        <h2 id="catalogTitle">片单观察：按类型检索成熟向动画</h2>
+        <p>下方检索框支持按类型与关键词实时过滤。所有条目仅为类型观察记录，具体内容请以各平台正式分级信息为准。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="catalogSearch" placeholder="输入类型或关键词，例如：悬疑、女性向、职场" aria-label="搜索片单观察条目">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="心理" type="button">心理</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+        <button class="chip" data-filter="职场" type="button">职场</button>
+        <button class="chip" data-filter="女性向" type="button">女性向</button>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的观察条目，换个关键词试试。</p>
+
+      <div class="card-grid" id="jobList">
+        <article class="card job-card" data-tags="心理 情感 关系">
+          <span class="tag">心理 · 情感</span>
+          <h3>《雨夜十分钟》</h3>
+          <p>以两个成年人反复错过的十分钟为线索，讨论亲密关系中的表达障碍。镜头克制，配乐留白，是理解成熟向心理叙事的好样本。</p>
+        </article>
+        <article class="card job-card" data-tags="悬疑 博弈 冒险">
+          <span class="tag">悬疑 · 博弈</span>
+          <h3>《倒带第七夜》</h3>
+          <p>非线性结构下的成人推理动画，角色在利益与信任间不断试探。高分级允许更锋利的场面描写，也要求观众更专注。</p>
+        </article>
+        <article class="card job-card" data-tags="职场 都市 孤独">
+          <span class="tag">职场 · 都市</span>
+          <h3>《深夜工位》</h3>
+          <p>写实向职场群像，围绕加班、经济压力与情感疏离展开。日本动漫男女禁十八在这里表现为成人世界的复杂与无奈，而非猎奇。</p>
+        </article>
+        <article class="card job-card" data-tags="女性向 情感 自我成长">
+          <span class="tag">女性向 · 成长</span>
+          <h3>《三十岁的分水岭》</h3>
+          <p>聚焦成年女性在事业与情感间的再选择，强调双向尊重和边界讨论，是近年成熟向作品的重要转向。</p>
+        </article>
+        <article class="card job-card" data-tags="心理 悬疑 记忆">
+          <span class="tag">心理 · 悬疑</span>
+          <h3>《镜面借阅证》</h3>
+          <p>记忆被反复改写的故事，借图书馆场景讨论身份认同。画面对比度高，适合对抽象叙事有耐心的成年观众。</p>
+        </article>
+        <article class="card job-card" data-tags="职场 都市 悬疑">
+          <span class="tag">都市 · 悬疑</span>
+          <h3>《末班电车之后》</h3>
+          <p>深夜电车与错位时间组成的都市怪谈，兼具成人向 romance 与悬疑结构，是成熟向动画里少见的轻松笔调。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="history" aria-labelledby="historyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CONTEXT</span>
+        <h2 id="historyTitle">创作脉络：成熟向动画如何走到今天</h2>
+        <p>理解「日本动漫男女禁十八」，需要回到产业与制度的双重脉络中。下面四个节点勾勒了这条线索的主要轮廓。</p>
+      </div>
+      <div class="split">
+        <figure class="figure-box">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1000&q=70"
+               alt="深夜影院放映厅的屏幕与座椅，象征日本动漫男女禁十八作品的深夜档放映传统" loading="lazy" width="1000" height="625">
+          <figcaption>深夜档的固定时段，是成熟向动画与成年观众彼此约定的基本机制。</figcaption>
+        </figure>
+        <ol class="timeline">
+          <li>
+            <b>1980s</b>
+            <h3>录像带时代与成人向市场</h3>
+            <p>家庭录像设备的普及让成人向动画找到独立发行的空间，创作者开始专门为成年观众设计叙事节奏。</p>
+          </li>
+          <li>
+            <b>1990s</b>
+            <h3>深夜放送与分级共识</h3>
+            <p>深夜时段成为成熟向作品的常规出口，电视台、制作委员会与审查机构逐渐形成可执行的分级共识。</p>
+          </li>
+          <li>
+            <b>2000s</b>
+            <h3>类型细化与视觉升级</h3>
+            <p>数字制作工具普及，画面表现力和类型细分同步提升，日本动漫男女禁十八的观众画像也越来越清晰。</p>
+          </li>
+          <li>
+            <b>2010s 之后</b>
+            <h3>全球流媒体与自我规范</h3>
+            <p>跨国平台带来更大的传播半径，也让内容提示、年龄核验与观看教育成为行业共同议题。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2 id="guideTitle">观看指南：成年观众的自检与选择</h2>
+        <p>成熟向动画的价值在于创作表达，而不是突破边界。以下四条建议帮助你把观看变成一次有准备的体验。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="tag">自检</span>
+          <h3>确认年龄与平台规则</h3>
+          <p>只选择明确标注分级、支持年龄核验的正式平台，不通过非正规渠道获取内容。这是最基本也最有效的保护。</p>
+        </article>
+        <article class="card">
+          <span class="tag">筛选</span>
+          <h3>看内容提示再看正片</h3>
+          <p>先阅读作品简介与内容提示，判断是否包含自己不适应的题材。日本动漫男女禁十八作品差异极大，预告片不是唯一依据。</p>
+        </article>
+        <article class="card">
+          <span class="tag">节奏</span>
+          <h3>为强叙事留出时间</h3>
+          <p>成熟向作品信息密度较高，连续刷剧容易丢失细节。建议在自然段落处暂停，给自己留出消化情绪的空间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">交流</span>
+          <h3>建立尊重型讨论习惯</h3>
+          <p>在社群讨论中避免剧透骚扰与越界提问，把交流重点放回叙事、美术与角色选择，成熟观众更懂得守住公共边界。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="note" aria-labelledby="noteTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">EDITOR'S NOTE</span>
+        <h2 id="noteTitle">观察笔记：我们如何评价一部成熟向作品</h2>
+        <p>评价成熟向动画，我们更看重它如何处理「张力」——人物关系、社会议题与影像表达之间的张力。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>叙事动机是否成立</h3>
+          <p>成熟画面如果只是噱头，作品很快会被遗忘。判断标准是每个镜头是否在推进人物动机，而不是单纯堆砌。</p>
+        </article>
+        <article class="card">
+          <h3>角色是否有主体性</h3>
+          <p>无论男女角色，都应拥有自己的目标、恐惧与选择。日本动漫男女禁十八题材尤其需要双向尊重，这也是近年评价体系的核心。</p>
+        </article>
+        <article class="card">
+          <h3>影像语言是否自觉</h3>
+          <p>色调、剪辑、声音构成成熟向作品的第二语言。真正优秀的作品会让观众记住一种情绪，而不仅是一张画面。</p>
+        </article>
+      </div>
+      <div class="action-row" aria-label="文章互动">
+        <button class="pill-btn" id="likeBtn" type="button" aria-pressed="false">
+          <span aria-hidden="true">♡</span> 有帮助 <span id="likeCount">186</span>
+        </button>
+        <button class="pill-btn" id="saveBtn" type="button" aria-pressed="false">
+          <span aria-hidden="true">☆</span> <span id="saveText">收藏本文</span>
+        </button>
+        <button class="pill-btn" id="copyBtn" type="button">
+          <span aria-hidden="true">⧉</span> 复制链接
+        </button>
+        <button class="pill-btn" id="shareBtn" type="button">
+          <span aria-hidden="true">↗</span> 分享提示
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于「日本动漫男女禁十八」题材，成年观众最常提出的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成熟向动画与普通动画的区别是什么？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>核心区别在于目标观众与表达尺度。成熟向作品假设观众具备成年人经验，因此可以处理更复杂的社会议题与心理描写，同时接受更明确的分级管理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在哪里可以合法观看分级作品？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议选择具备正规授权、提供内容分级标签与年龄核验机制的平台。不同地区可获取的片源存在差异，请以当地法律法规与平台规则为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些作品要做深夜播出？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>深夜时段是成年观众集中收看的窗口，也能给制作方更大的表达空间。播出时段的安排本身，就是日本动漫男女禁十八题材与观众之间的信用约定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何更理性地讨论这类题材？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>把讨论焦点放在叙事逻辑、角色选择和影像语言上，避免越界提问和剧透骚扰。成熟题材需要成熟的讨论氛围，这是观众共同塑造的结果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>映像分级观察站</h4>
+        <p>以观察者视角记录日本动漫男女禁十八题材的类型演变、分级实践与观看文化。我们相信，成熟的创作需要成熟的观众一起守护边界。</p>
+        <p>内容仅面向成年读者，具体分级与获取方式请以各地区合法平台公示为准。</p>
+      </div>
+      <div>
+        <h4>板块导航</h4>
+        <div class="foot-links">
+          <a href="#types">类型谱系</a>
+          <a href="#catalog">片单观察</a>
+          <a href="#history">创作脉络</a>
+          <a href="#guide">观看指南</a>
+        </div>
+      </div>
+      <div>
+        <h4>订阅与联系</h4>
+        <p>每个季度更新一次成熟向动画观察笔记。</p>
+        <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+        <p><a href="#faq">查看常见问答</a></p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 映像分级观察站 · 成年观众阅览手册 · 内容仅供分级讨论与观看参考</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  var navToggle = document.getElementById('navToggle');
+  var navMobile = document.getElementById('navMobile');
+  navToggle.addEventListener('click', function () {
+    var open = navMobile.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  navMobile.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      navMobile.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  var search = document.getElementById('catalogSearch');
+  var chips = document.querySelectorAll('.chip');
+  var jobs = document.querySelectorAll('.job-card');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter() {
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    jobs.forEach(function (card) {
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchFilter = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = !q || tags.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchFilter && matchQuery;
+      card.classList.toggle('hide', !show);
+      if (show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function (item) {
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function () {
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function (other) {
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function () {
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? 187 : 186;
+    showToast(liked ? '已记录你的反馈，谢谢' : '已取消反馈');
+  });
+
+  var saveBtn = document.getElementById('saveBtn');
+  var saveText = document.getElementById('saveText');
+  var saved = false;
+  saveBtn.addEventListener('click', function () {
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveText.textContent = saved ? '已收藏' : '收藏本文';
+    showToast(saved ? '已加入收藏列表' : '已取消收藏');
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function () {
+    var url = window.location.href;
+    function done() { showToast('链接已复制到剪贴板'); }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch (err) { showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: document.title, url: window.location.href }).catch(function () {});
+    } else {
+      showToast('可复制本页链接分享给成年读者');
+    }
+  });
+
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function () {
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  backTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
